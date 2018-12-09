@@ -1,5 +1,6 @@
-| Version | Encryption |
-| --- | --- |
+| Version | Encryption | Client Version |
+| --- | --- | --- |
+| 0.2 | ? | Android 2.6.1958 |
 | 1.1 | ? |
 | 1.2 | ? |
 | 1.4 | Rivest Cipher 4 (RC4) |
