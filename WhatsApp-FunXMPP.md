@@ -17,3 +17,4 @@
 | 1.7 | ? | ? | ? | Does it exist? Or is this 2.0? |
 | 2.0 | Yes ([[TokenMap\|Whatsapp-Protocol-2.0]]) | Noise | ? | |
 | 2.1 | Yes ([[TokenMap\|Whatsapp-Protocol-2.1]]) | Noise | Android: 2.18.338 (452571) --> 2.18.361 (452598) | |
+| 3.0 | Yes ([[TokenMap\|Whatsapp-Protocol-3.0]]) | Noise | ? | |
