@@ -1,6 +1,5 @@
 Version 1 of the WhatsApp Registration process.
-
-<ins>**DEPRECATED**</ins>: Use [WhatsApp Verification (v2)](./WhatsApp-Verification-(v2))
+<ins>**DEPRECATED:**</ins> _Use [WhatsApp Verification (v2)](./WhatsApp-Verification-(v2))_
 
 **Base URL:** `https://r.whatsapp.net/v1`
 
@@ -8,9 +7,9 @@ Version 1 of the WhatsApp Registration process.
 
 Check if this number exists on the WhatsApp server.
 
-**URL:** Base URL + `exist.php`
-
 ## Request
+
+**URL:** Base URL + `/exist.php`
 
 **Method:** `GET`
 
@@ -18,9 +17,11 @@ Check if this number exists on the WhatsApp server.
  - `User-Agent`
 
 **Parameters:**
- - `cc`: Country Code
- - `in`: Internal Number
- - `udid`: Unique Device Identifier
+| Parameter | Description | Optional/Required |
+| -- | -- | -- |
+| `cc` | Country Code | Required |
+| `in` | Internal Number | Required |
+| `udid` | Unique Device Identifier | Required? |
 
 ## Response
 
@@ -44,9 +45,9 @@ Check if this number exists on the WhatsApp server.
 
 Request a code.
 
-**URL:** Base URL + `code.php`
-
 ## Request
+
+**URL:** Base URL + `/code.php`
 
 **Method:** `GET`
 
@@ -54,16 +55,18 @@ Request a code.
  - `User-Agent`
 
 **Parameters:**
- - `cc`: Country Code
- - `to`: Full phone number where to send the code <ins>to</ins>
- - `in`: Internal Number
- - `udid`: Unique Device Identifier
- - `lg`: Language
- - `lc`: Language Country
- - `mnc`: Mobile Network Code
- - `method`: Method of sending the code
- - `reason`: Reason
- - `token`: Token
+| Parameter | Description | Optional/Required |
+| -- | -- | -- |
+| `cc` | Country Code | Required |
+| `to` | To: Full phone number where to send the code <ins>to</ins> | Required? |
+| `in` | Internal Number | Required |
+| `udid` | Unique Device Identifier | Required? |
+| `lg` | Language | ? |
+| `lc` | Language Country | ? |
+| `mnc` | Mobile Network Code | ? |
+| `method` | Method of sending the code | ? |
+| `reason` | Reason | ? |
+| `token` | Token | ? |
 
 ## Response
 
@@ -95,9 +98,9 @@ Request a code.
 
 Register the number with the received code.
 
-**URL:** Base URL + `register.php`
-
 ## Request
+
+**URL:** Base URL + `/register.php`
 
 **Method:** `GET`
 
@@ -105,10 +108,12 @@ Register the number with the received code.
  - `User-Agent`
 
 **Parameters:**
- - `cc`: Country Code
- - `in`: Internal Number
- - `udid`: Unique Device Identifier
- - `code`: Code
+| Parameter | Description | Optional/Required |
+| -- | -- | -- |
+| `cc` | Country Code | Required |
+| `in` | Internal Number | Required |
+| `udid` | Unique Device Identifier | Required? |
+| `code` | Code | Required |
 
 ## Response
 
