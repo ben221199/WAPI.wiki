@@ -1,11 +1,15 @@
+Version 2 of the WhatsApp Verification process.
+
+**Base URL:** `https://v.whatsapp.net/v2`
+
 # Exist
 
-_TODO_
+**URL:** Base URL + `exist`
 
 # Code
 
-_TODO_
+**URL:** Base URL + `code`
 
 # Register
 
-_TODO_
+**URL:** Base URL + `register`
