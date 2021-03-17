@@ -1,8 +1,14 @@
-Base URL: `https://r.whatsapp.net/v1`
+Version 1 of the WhatsApp Registration process.
+
+<ins>**DEPRECATED**</ins>: Use [WhatsApp Verification (v2)](./WhatsApp-Verification-(v2))
+
+**Base URL:** `https://r.whatsapp.net/v1`
 
 # Exist
 
-URL: Base URL + `exist.php`
+Check if this number exists on the WhatsApp server.
+
+**URL:** Base URL + `exist.php`
 
 ## Request
 
@@ -36,7 +42,9 @@ URL: Base URL + `exist.php`
 
 # Code
 
-URL: Base URL + `code.php`
+Request a code.
+
+**URL:** Base URL + `code.php`
 
 ## Request
 
@@ -85,7 +93,9 @@ URL: Base URL + `code.php`
 
 # Register
 
-URL: Base URL + `register.php`
+Register the number with the received code.
+
+**URL:** Base URL + `register.php`
 
 ## Request
 
