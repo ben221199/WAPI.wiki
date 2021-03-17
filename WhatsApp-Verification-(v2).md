@@ -8,7 +8,20 @@ Check if this number exists on the WhatsApp server.
 
 ## Request
 
-**URL:** Base URL + `exist`
+**URL:** Base URL + `/exist`
+
+**Method:** `GET`
+
+**Headers:**
+ - `User-Agent`
+
+**Parameters:**
+| Parameter | Description | Optional/Required |
+| -- | -- | -- |
+| `authkey` | Authkey is the public key of the `client_static_keypair` | Required |
+| `cc` | Country Code | Required |
+| `in` | Internal Number | Required |
+| `id` | Identifier | Required |
 
 ## Response
 
@@ -20,7 +33,22 @@ Request a code.
 
 ## Request
 
-**URL:** Base URL + `code`
+**URL:** Base URL + `/code`
+
+**Method:** `GET`
+
+**Headers:**
+ - `User-Agent`
+
+**Parameters:**
+| Parameter | Description | Optional/Required |
+| -- | -- | -- |
+| `authkey` | Authkey is the public key of the `client_static_keypair` | Required |
+| `cc` | Country Code | Required |
+| `in` | Internal Number | Required |
+| `token` | Token | Required |
+| `id` | Identifier | Required |
+| `method` | Method (`sms`/`voice`) | Required |
 
 ## Response
 
@@ -32,7 +60,21 @@ Register the number with the received code.
 
 ## Request
 
-**URL:** Base URL + `register`
+**URL:** Base URL + `/register`
+
+**Method:** `GET`
+
+**Headers:**
+ - `User-Agent`
+
+**Parameters:**
+| Parameter | Description | Optional/Required |
+| -- | -- | -- |
+| `authkey` | Authkey is the public key of the `client_static_keypair` | Required |
+| `cc` | Country Code | Required |
+| `in` | Internal Number | Required |
+| `code` | Code | Required |
+| `id` | Identifier | Required |
 
 ## Response
 
