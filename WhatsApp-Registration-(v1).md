@@ -1,5 +1,5 @@
 Version 1 of the WhatsApp Registration process.
-<ins>**DEPRECATED:**</ins> _Use [WhatsApp Verification (v2)](./WhatsApp-Verification-(v2))_
+<ins>**DEPRECATED:**</ins> _Use [[WhatsApp Verification (v2)\|WhatsApp-Verification-(v2)]]_
 
 **Base URL:** `https://r.whatsapp.net/v1`
 
