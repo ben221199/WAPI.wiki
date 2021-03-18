@@ -2,11 +2,13 @@
 
 | Version | Encoded | Encryption | Client Version | Description |
 | --- | --- | --- | --- | --- |
-| Fun | No | None | Android: 2.1.9404 (9404) --> 2.1.10164 (10164) | |
+| Fun | No | None | **Android:** 2.1.9404 (9404) --> 2.1.10164 (10164) | |
 | 0.0 | ? | ? | ? | Does it exist? |
 | 0.1 | ? | ? | ? | Does it exist? |
-| 0.2 | Yes ([[TokenMap\|Whatsapp-Protocol-0.2]]) | ? | Android: 2.6.1958 (11958) | |
-| 0.3 | ? | ? | ? | Does it exist? Or is this 1.0? |
+| 0.2 | Yes ([[TokenMap\|Whatsapp-Protocol-0.2]]) | ? | **Android:** 2.6.1958 (11958) | |
+| 0.3 | ? | ? | ? | Does it exist? |
+| 0.4 | Yes ([[TokenMap\|Whatsapp-Protocol-0.4]]) | ? | **Android:** 2.6.6434 (16434) | |
+| 0.5 | ? | ? | ? | Does it exist? Or is this 1.0? |
 | 1.0 | ? | ? | ? | Does it exist? |
 | 1.1 | Yes ([[TokenMap\|Whatsapp-Protocol-1.1]]) | ? | ? | |
 | 1.2 | Yes ([[TokenMap\|Whatsapp-Protocol-1.2]]) | ? | ? | |
