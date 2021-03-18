@@ -20,3 +20,5 @@
 | 2.0 | Yes ([[TokenMap\|Whatsapp-Protocol-2.0]]) | Noise | ? | |
 | 2.1 | Yes ([[TokenMap\|Whatsapp-Protocol-2.1]]) | Noise | Android: 2.18.338 (452571) --> 2.18.361 (452598) | |
 | 3.0 | Yes ([[TokenMap\|Whatsapp-Protocol-3.0]]) | Noise | ? | |
+| 4.0 | Yes ([[TokenMap\|Whatsapp-Protocol-4.0]]) | Noise | ? | |
+| 4.1 | Yes ([[TokenMap\|Whatsapp-Protocol-4.1]]) | Noise | ? | |
