@@ -48,13 +48,15 @@ XX means:
  - `e`: Server sends it's `server_ephemeral_public` (unencrypted) to the client.
  - `ee`: Both client and server calculate the shared secret with the received public ephemeral and their stored private ephemeral.
  - `s`: Server sends it's `server_static_public` (encrypted with `ee`) to the client (in same packet).
- - `es`: Server calculate the shared secret with the received public ephemeral and their stored private static.
+ - `es`: Server calculates the shared secret with the received public ephemeral and their stored private static.
  - Server sends it's Certificate payload (encrypted with `es`) to the client (in same packet).
 
 ### Client Finish
 
+**Direction:** Client -> Server
+
  - `s`: Client sends it's `client_static_public` (encrypted with es`) to the server.
- - `se`: Client calculate the shared secret with the received public ephemeral and their stored private static.
+ - `se`: Client calculates the shared secret with the received public ephemeral and their stored private static.
  - Client sends it's User-Agent payload (encrypted with `se`) to the server (in same packet).
 
 ## IK
@@ -63,8 +65,36 @@ IK means:
  - Static key for initiator <ins>**I**</ins>mmediately transmitted to responder, despite reduced or absent identity hiding
  - Static key for responder <ins>**K**</ins>nown to initiator
 
-//TODO
+### Client Hello
+
+**Direction:** Client -> Server
+
+ - `e`: Client sends it's `client_ephemeral_public` (unencrypted) to the server.
+ - `es`: Server calculates the shared secret with the received public ephemeral and their stored private static.
+ - `s`: Client sends it's `client_static_public` (encrypted with es`) to the server (in same packet).
+ - `ss`: Both client and server calculate the shared secret with the received/stored public static and their stored private static.
+
+### Server Hello
+
+**Direction:** Server -> Client
+
+NOTE: If this packet does have a `server_static_public`, than you should look at [Server Hello (XXfallback)](#server-hello-2).
+
+ - TODO
 
 ## XXfallback
 
-//TODO
+XXfallback means:
+ - Fallback to `XX`, when `IK` fails.
+
+### Server Hello
+
+**Direction:** Server -> Client
+
+ - TODO
+
+### Client Finish
+
+**Direction:** Client -> Server
+
+ - TODO
