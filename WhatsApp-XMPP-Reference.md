@@ -30,6 +30,22 @@
 <chatstate from="otherJID@s.whatsapp.net"><composing/></chatstate>
 <chatstate from="otherJID@s.whatsapp.net"><paused/></chatstate>
 ```
+# Failure:
+
+```xml
+<failure/>
+```
+
+| Attribute | Description |
+| -- | -- |
+| `location` | Datacenter location of connection |
+| `reason` | Reason of failure |
+
+## Receive:
+
+```xml
+<failure reason="401" location="nao"/>
+```
 
 # Inbound:
 
@@ -130,4 +146,24 @@ _None_
 ```xml
 <presence from="otherJID@s.whatsapp.net"/>
 <presence from="otherJID@s.whatsapp.net" type="unavailable" last="1623849759"/>
+```
+
+# Success:
+
+```xml
+<success/>
+```
+
+| Attribute | Description |
+| -- | -- |
+| `abprops` | ? |
+| `creation` | Time of account creation (epoch) |
+| `location` | Datacenter location of connection |
+| `props` | ? |
+| `t` | Time of account login (epoch) |
+
+## Receive:
+
+```xml
+<success t="162385119" props="26" location="nao" abprops="0" creation="162211362"/>
 ```
