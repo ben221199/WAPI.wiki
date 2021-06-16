@@ -1,22 +1,85 @@
-## Set presence:
+# Chat State:
+
+```xml
+<chatstate/>
+```
+
+| Attribute | Description |
+| -- | -- |
+| `from` | Receiving **from** this JID. |
+| `to` | Sending **to** this JID. |
+
+| Child | Description |
+| -- | -- |
+| `<active/>` | User is actively participating in the chat session. |
+| `<composing/>` | User is composing a message. |
+| `<paused/>` | User had been composing but now has stopped. |
+| `<inactive/>` | User has not been actively participating in the chat session. |
+| `<gone/>` | User has effectively ended their participation in the chat session. |
+
+## Send:
+
+```xml
+<chatstate to="otherJID@s.whatsapp.net"><composing/></chatstate>
+<chatstate to="otherJID@s.whatsapp.net"><paused/></chatstate>
+```
+
+## Receive:
+
+```xml
+<chatstate from="otherJID@s.whatsapp.net"><composing/></chatstate>
+<chatstate from="otherJID@s.whatsapp.net"><paused/></chatstate>
+```
+
+# Inbound:
+
+```xml
+<ib/>
+```
+
+# Info/Query:
+
+```xml
+<iq/>
+```
+
+
+## Get server properties:
 
 #### Request:
 
 ```xml
-<presence type="{type}" to="{jid}@s.whatsapp.net"/>
+<iq id="123" type="get" xmlns="w" to="s.whatsapp.net">
+	<props/>
+</iq>
 ```
 
-| Type | Description | Attributes |
-| -- | -- | -- |
-| `active` | Active (as long as connected) | _None_ |
-| `unavailable` | Unavailable | _None_ |
-| `available` | Available | `name` (optional) |
-| `subscribe` | Subscribe (as long as connected) | `to` (required) |
-| `unsubscribe` | Unsubscribe | `to` (required) |
+## Ping:
 
-#### Response
+#### Request:
 
-_None_
+```xml
+<iq id="123" xmlns="w:p" type="get" to="s.whatsapp.net">
+	<ping/>
+</iq>
+```
+### Response:
+
+...
+
+## Pong:
+
+#### Request:
+
+```xml
+<iq to="s.whatsapp.net" id="123" type="result">
+	<ping/>
+</iq>
+```
+
+### Response:
+
+...
 
 ## Set profile picture:
 
@@ -32,3 +95,39 @@ _None_
 #### Response:
 
 _None_
+
+# Presence
+
+```xml
+<presence/>
+```
+
+| Attribute | Description |
+| -- | -- |
+| `from` | Receiving **from** this JID. |
+| `name` | Some nickname (?) |
+| `last` | Last online time (epoch) |
+| `to` | Sending **to** this JID. |
+
+| `type` attribute | Description |
+| -- | -- |
+| `active` | Active (as long as connected) |
+| `unavailable` | Unavailable |
+| `available` | Available |
+| `subscribe` | Subscribe (as long as connected) |
+| `unsubscribe` | Unsubscribe |
+
+## Send:
+
+```xml
+<presence type="available"/>
+<presence to="otherJID@s.whatsapp.net" type="subscribe"/>
+<presence to="otherJID@s.whatsapp.net" type="unsubscribe"/>
+```
+
+## Receive:
+
+```xml
+<presence from="otherJID@s.whatsapp.net"/>
+<presence from="otherJID@s.whatsapp.net" type="unavailable" last="1623849759"/>
+```
