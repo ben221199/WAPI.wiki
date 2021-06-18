@@ -144,6 +144,14 @@ _None_
 <message/>
 ```
 
+## Receive:
+
+```xml
+<message from="otherJID@s.whatsapp.net" type="text" id="123" t="1623854590" notify="Name of User">
+	<enc v="2" type="msg">{{encryptedProtobuf}}</enc>
+</message>
+```
+
 # Presence
 
 ```xml
