@@ -1,3 +1,29 @@
+# Ack:
+
+```xml
+<ack/>
+```
+
+| Attribute | Description |
+| -- | -- |
+| `class` | `message`, `receipt`, `?` |
+| `from` | Receiving **from** this JID. |
+| `id` | Stanza ID |
+| `participant` | Participant of group |
+| `t` | Time (epoch) |
+| `to` | Sending **to** this JID. |
+| `type` | `delivery`, `read` |
+
+## Send:
+
+_TODO_
+
+## Receive:
+
+```xml
+<ack from="otherJID@s.whatsapp.net" class="receipt" type="read" id="123"/>
+```
+
 # Chat State:
 
 ```xml
@@ -13,9 +39,9 @@
 | -- | -- |
 | `<active/>` | User is actively participating in the chat session. |
 | `<composing/>` | User is composing a message. |
-| `<paused/>` | User had been composing but now has stopped. |
-| `<inactive/>` | User has not been actively participating in the chat session. |
 | `<gone/>` | User has effectively ended their participation in the chat session. |
+| `<inactive/>` | User has not been actively participating in the chat session. |
+| `<paused/>` | User had been composing but now has stopped. |
 
 ## Send:
 
@@ -112,6 +138,12 @@
 
 _None_
 
+# Message
+
+```xml
+<message/>
+```
+
 # Presence
 
 ```xml
@@ -128,9 +160,9 @@ _None_
 | `type` attribute | Description |
 | -- | -- |
 | `active` | Active (as long as connected) |
-| `unavailable` | Unavailable |
 | `available` | Available |
 | `subscribe` | Subscribe (as long as connected) |
+| `unavailable` | Unavailable |
 | `unsubscribe` | Unsubscribe |
 
 ## Send:
